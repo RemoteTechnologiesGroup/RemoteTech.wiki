@@ -2,6 +2,7 @@
 2. Developers perform manual QA
 3. In case of regressions, repeat 1 & 2 until a stable release is ready
 4. Update release notes wiki page
-5. Upload zipfile to Github (eg `RemoteTech-1.4.0.zip`)
-6. Upload same zipfile to Curse
-7. Update forum thread
+5. Set version number in `RemoteTech.version` to the latest release.
+6. Upload zipfile to Github (eg `RemoteTech-1.4.0.zip`)
+7. Upload same zipfile to Curse
+8. Update forum thread
