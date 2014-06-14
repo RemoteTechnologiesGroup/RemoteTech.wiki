@@ -16,18 +16,17 @@ An extensive instruction manual is available at http://remotetechnologiesgroup.g
 
 Curse - TBC
 
-GitHub - https://github.com/RemoteTechnologiesGroup/RemoteTech/releases
+GitHub - https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/latest
 
-**Important:** GitHub releases come in two flavours - the 'latest release' (labelled in green) is a mirror for the latest official release, and is a mirror of whatever is available on Curse.
+Pre-release builds - https://github.com/RemoteTechnologiesGroup/RemoteTech/releases
 
-The 'pre-releases' (labelled in orange) are debug builds of the current development tree. This is not guaranteed to be feature-complete or bug-free. They are intended for those that wish to test out the next version of RemoteTech 2 before it goes on general release and are aware of the risks of doing so.
+**Important:** The 'pre-releases' are debug builds of the current development tree. This is not guaranteed to be feature-complete or bug-free. They are intended for those that wish to test out the next version of RemoteTech 2 before it goes on general release and are aware of the risks of doing so.
 
 ## What's new in version 1.4.0
 
 ### Features:
 
 * KSP-AVC Support
-* Updated bundled ModuleManager to 2.1.5
 * EXEC commands are now executed at the correct time in advance of the maneuver node (accounts for signal delay and vessel acceleration)
 * Added logging to API - useful for developers of mods that wish to interact with RT - requires `VERBOSE_DEBUG_LOG = True` in `settings.cfg`
 
@@ -42,16 +41,13 @@ The 'pre-releases' (labelled in orange) are debug builds of the current developm
 * Fixed calculation of burn time for EXEC commands when engine thrust limit is less than 100%
 * Fixed calculation of burn time for EXEC commands when using ModuleEnginesFX parts (eg. NASA 'Kerbodyne' engines)
 
-### Miscellaneous:
-
-* Minor codebase tweaks and cleanups
-* Continuous Integration via Travis CI - https://travis-ci.org/RemoteTechnologiesGroup/RemoteTech
-
 For past release notes, please consult https://github.com/RemoteTechnologiesGroup/RemoteTech/wiki/Release-Notes
 
 ## Bug Reports
 
-To make a Bug Report, **please** use the Github issue tracker - https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/new and **please** follow the instructions at https://github.com/RemoteTechnologiesGroup/RemoteTech/blob/master/CONTRIBUTING.md when reporting your bug.
+To make a Bug Report, **please** use the Github issue tracker. You can browse the current list of issues to see if your problem has already been reported at somebody else at https://github.com/RemoteTechnologiesGroup/RemoteTech/issues
+
+New issues can be raised at https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/new and **please** follow the instructions at https://github.com/RemoteTechnologiesGroup/RemoteTech/blob/master/CONTRIBUTING.md when reporting your bug.
 
 Forum posts are difficult to track, and incomplete reports make it impossible for us to locate the source of the problem.
 
