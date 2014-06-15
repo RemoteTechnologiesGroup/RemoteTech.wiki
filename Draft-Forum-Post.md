@@ -10,7 +10,7 @@ RemoteTech is a modification for Squad’s ‘Kerbal Space Program’ (KSP) whic
 
 ## Instruction Manual
 
-An extensive instruction manual is available at http://remotetechnologiesgroup.github.io/RemoteTech/ and includes a player guide, gameplay mechanics, detailed part summaries and tutorials.
+An extensive instruction manual is available at http://remotetechnologiesgroup.github.io/RemoteTech/ and includes a player guide, gameplay mechanics, detailed part summaries, and tutorials.
 
 ## Download
 
@@ -20,7 +20,7 @@ GitHub - https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/latest
 
 Pre-release builds - https://github.com/RemoteTechnologiesGroup/RemoteTech/releases
 
-**Important:** The 'pre-releases' are debug builds of the current development tree. This is not guaranteed to be feature-complete or bug-free. They are intended for those that wish to test out the next version of RemoteTech 2 before it goes on general release and are aware of the risks of doing so.
+**Important:** The 'pre-releases' are debug builds of the current development tree. They are not guaranteed to be feature-complete or bug-free. They are intended for those that wish to test out the next version of RemoteTech 2 before it goes on general release and are aware of the risks of doing so.
 
 ## What's new in version 1.4.0
 
@@ -45,7 +45,7 @@ For past release notes, please consult https://github.com/RemoteTechnologiesGrou
 
 ## Bug Reports
 
-To make a Bug Report, **please** use the Github issue tracker. You can browse the current list of issues to see if your problem has already been reported at somebody else at https://github.com/RemoteTechnologiesGroup/RemoteTech/issues
+To make a Bug Report, **please** use the Github issue tracker. You can browse the current list of issues to see if your problem has already been reported by somebody else at https://github.com/RemoteTechnologiesGroup/RemoteTech/issues
 
 New issues can be raised at https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/new and **please** follow the instructions at https://github.com/RemoteTechnologiesGroup/RemoteTech/blob/master/CONTRIBUTING.md when reporting your bug.
 
