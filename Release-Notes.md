@@ -1,3 +1,17 @@
+# Version 1.4.1
+## Released TBD
+### Features:
+* Compatible with KSP 0.24. Some part costs have changed.
+
+### Bug Fixes:
+* Flight computer now slews much more accurately and efficiently.
+* Flight computer will now take RCS thrust into account when slewing.
+* Signal delay window is now sized properly for all Flight GUI settings.
+* Ships can now be renamed from the right-click menu at any time. Note that they can still be renamed from the tracking station.
+* Reverted 1.4.0 fix for electric charge consumption at higher time-warp factors (fix was causing electricity use to be underestimated).
+* Fixed conflicts with mods that depend on RemoteTech.
+* Reduced logging should cause less lag.
+
 # Version 1.4.0
 ## Released June 16, 2014
 ### Features:
