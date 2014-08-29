@@ -1,5 +1,5 @@
 # Version 1.4.1
-## Released TBD
+## Released August 28, 2014
 ### Features:
 * Compatible with KSP 0.24. Some part costs have changed.
 
