@@ -1,3 +1,18 @@
+#Version 1.5.0
+## Release date TBD
+### Features:
+* The number of crew needed to both operate a command station and fly a ship can now be configured on a part-by-part basis.
+* B9 and FASA parts now officially supported.
+* The 3 km omni upgrade to probe cores now appears in the tech tree.
+* Module Manager patches now support MM2 features, including `:BEFORE`, `:FOR`, and `:AFTER` blocks.
+
+### Bug Fixes:
+* Pointing a dish at Mission Control from a fresh RemoteTech install will no longer corrupt saves.
+* Research will now be completely transmitted in 64-bit KSP.
+* Ships will no longer have signal delay many times larger than they should.
+* If a ship is loaded while out of contact, you will no longer be able to toggle controls that should be inactive.
+* RemoteTech config files will no longer appear to be on one line when opened in a text editor that only recognizes Windows line endings.
+
 # Version 1.4.1
 ## Released August 28, 2014
 ### Features:
