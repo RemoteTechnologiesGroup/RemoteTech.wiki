@@ -4,7 +4,7 @@
 * The number of crew needed to both operate a command station and fly a ship can now be configured on a part-by-part basis.
 * B9 and FASA parts now officially supported.
 * The 3 km omni upgrade to probe cores now appears in the tech tree.
-* Module Manager patches now support MM2 features, including `:BEFORE`, `:FOR`, and `:AFTER` blocks.
+* Module Manager patches now support MM2 features, including `:BEFORE`, `:FOR`, and `:AFTER` patch ordering.
 
 ### Bug Fixes:
 * Pointing a dish at Mission Control from a fresh RemoteTech install will no longer corrupt saves.
