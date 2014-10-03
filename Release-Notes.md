@@ -1,7 +1,7 @@
 #Version 1.5.0
 ## Release date TBD
 
-WARNING: this release the mod's directory structure. Please delete the old `RemoteTech2` directory before installing this version.
+WARNING: this release changes the mod's directory structure. Please delete the old `RemoteTech2` directory before installing this version.
 
 ### Features:
 * Vessel lists in antenna targeting window and in map view can now be customized using the map view filters (thanks to monstah for the suggestion!)
