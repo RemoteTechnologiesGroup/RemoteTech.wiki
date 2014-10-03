@@ -1,5 +1,8 @@
 #Version 1.5.0
 ## Release date TBD
+
+WARNING: this release the mod's directory structure. Please delete the old `RemoteTech2` directory before installing this version.
+
 ### Features:
 * Vessel lists in antenna targeting window and in map view can now be customized using the map view filters (thanks to monstah for the suggestion!)
 * The number of crew needed to both operate a command station and fly a ship can now be configured on a part-by-part basis.
