@@ -1,7 +1,7 @@
 #Version 1.5.0
 ## Release date TBD
 ### Features:
-* Map view filters now filter vessel lists in antenna targeting window and map view (thanks to monstah for the suggestion!)
+* Vessel lists in antenna targeting window and in map view can now be customized using the map view filters (thanks to monstah for the suggestion!)
 * The number of crew needed to both operate a command station and fly a ship can now be configured on a part-by-part basis.
 * B9 and FASA parts now officially supported.
 * The 3 km omni upgrade to probe cores now appears in the tech tree.
