@@ -17,6 +17,7 @@
 * Flight computer clocks will keep running even if the vessel runs out of power (though you still need power to actually *do* anything). This is a workaround for a KSP bug that causes energy consumption to be overestimated at maximum time warp.
 
 ### Bug Fixes:
+* Icons in map view easier to understand.
 * Research will now be completely transmitted in 64-bit KSP.
 * Pointing a dish at Mission Control from a fresh RemoteTech install will no longer corrupt saves.
 * Ships will no longer have signal delay many times larger than they should.
