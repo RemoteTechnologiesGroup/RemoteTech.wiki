@@ -1,10 +1,12 @@
 #Version 1.5.0
 ## Release date TBD
 
-WARNING: this release changes the mod's directory structure. Please delete the old `RemoteTech2` directory before installing this version.
+**WARNING:** this release changes the mod's folder and DLL names from `RemoteTech2` to `RemoteTech`. You must delete the old `RemoteTech2` directory before installing this version. We take **NO RESPONSIBILITY** for any bugs that may happen from having both `RemoteTech` and `RemoteTech2` in your `GameData` folder.
 
 ### Features:
+* The mod has officially been renamed from RemoteTech 2 to RemoteTech. Ignore the warning above at your own peril.
 * Vessel lists in antenna targeting window and in map view can now be customized using the map view filters (thanks to monstah for the suggestion!)
+* If you use FAR or NEAR, you can now protect antennas from breaking by putting them inside a fairing.
 * The number of crew needed to both operate a command station and fly a ship can now be configured on a part-by-part basis.
 * B9 and FASA parts now officially supported.
 * The 3 km omni upgrade to probe cores now appears in the tech tree.
