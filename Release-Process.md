@@ -1,9 +1,9 @@
-1. Prepare release for internal review as a 'Release Candidate' (eg `RemoteTech-1.4.0-RC1.zip`)
-2. Developers perform manual QA
+1. Use Travis to auto-build updates to the release branch (e.g., `build-1.6.0-256.zip`).
+2. Developers perform manual QA using pre-release builds.
 3. In case of regressions, repeat 1 & 2 until a stable release is ready
-4. Update release notes wiki page
-5. Set version number in `RemoteTech.version` to the latest release.
-6. Create release zipfile (eg `RemoteTech-1.4.0.zip`)
-7. Upload zipfile to Github
-8. Upload same zipfile to Curse
-9. Update forum thread
+4. Update release notes wiki page.
+5. Update `CHANGES.md` with contents of release wiki.
+6. Update `RemoteTech.version` to the latest release info. 
+7. Edit Travis build from master: rename zip to, e.g., `RemoteTech-1.6.0.zip`. Add release name and abridged release notes. Remove pre-release flag when finished.
+8. Upload same zipfile to KerbalStuff.
+9. Update forum thread.
