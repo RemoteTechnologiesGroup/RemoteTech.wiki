@@ -1,5 +1,42 @@
+#Version 1.6.4
+**Released May 07, 2015**
+
+### KSP 1.0 compatibility
+
+### Flightcomputer:
+* The +/- Buttons on the pitch/head and roll fields are now trigger buttons. You can now hold the mouse button to increase/decrease the value
+* You can now use the mousewheel over the pitch/head and roll input fields to increase/decrease the value
+
+### General:
+* Added configs for Sounding Rockets
+* A bunch of cleanup
+* Modulemanager update to v2.6.3
+* We'll now support [ControlLock-Addon](http://forum.kerbalspaceprogram.com/threads/108561-0-90-%28Apr12-15%29-Control-Lock-Input-text-into-text-fields-without-issuing-commands-to-your-vessel) created by Diazo
+* Added the LLLMicrochip to the LLL_Probes.cfg
+* Maneuver burns are now 100% precise by decreasing the throttle at the end of the burn
+
+### Modders:
+* Modders can now add their own commands directly to the flightcomputer queue (experimental) For more infos please see this [thread](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/233)
+* We added a new method `HasLocalControl(GUID): bool` to check the vessel is local controlled or not
+
+### Bug Fixes:
+* We fixed the double definition of LLLCommPole2 on the LLL_Antennas.cfg
+* We fixed inaccurate maneuver burns with monoprop engines
+
+
+#Version 1.6.3
+**Released February 06, 2015**
+
+### Bug Fixes:
+* We've fixed an old issue where unloading a vessel can cause a log spamming with KeyNotFoundException
+* We'll now log the current RemoteTech FileVersion to the ksp.log
+* Stations will now properly re-registered as a station after unloading
+* Stations will now properly registered as a station even if the first part is not the Remote Guidance Unit
+* Fix for loading a saved RemoteTech EventCommand like 'activate antenna'
+
+
 #Version 1.6.2
-## Released January 24, 2015
+**Released January 24, 2015**
 
 ### Bug Fixes:
 * Fixed an issue that can cause the KSP UI to be not clickable anymore after docking (thx DaveTSG for reporting)
@@ -10,7 +47,7 @@
 
 
 #Version 1.6.1
-## Released January 19, 2015
+**Released January 19, 2015**
 
 ### Bug Fixes:
 * Fix for the calculation of the manual delay after switching to the vessel with saved commands
@@ -20,7 +57,7 @@
 
 
 #Version 1.6.0
-## Released January 11, 2015
+**Released January 11, 2015**
 
 ###Features:
 #####Flightcomputer:
@@ -52,7 +89,7 @@
 
 
 #Version 1.5.2
-## Released December 21, 2014
+**Released December 21, 2014**
 
 ### Bug Fixes:
 * Compatible with KSP 0.90.
@@ -61,7 +98,7 @@
 
 
 #Version 1.5.1
-## Released October 9, 2014
+**Released October 9, 2014**
 
 **WARNING:** the 1.5 release changes the mod's folder and DLL names from `RemoteTech2` to `RemoteTech`. If you are upgrading from 1.4, you must delete the old `RemoteTech2` directory before installing this version. We take **NO RESPONSIBILITY** for any bugs that may happen from having both `RemoteTech` and `RemoteTech2` in your `GameData` folder.
 
@@ -74,7 +111,7 @@
 * Tech tree node for integrated omni antenna now displays correctly.
 
 #Version 1.5.0
-## Released October 7, 2014
+**Released October 7, 2014**
 
 **WARNING:** this release changes the mod's folder and DLL names from `RemoteTech2` to `RemoteTech`. You must delete the old `RemoteTech2` directory before installing this version. We take **NO RESPONSIBILITY** for any bugs that may happen from having both `RemoteTech` and `RemoteTech2` in your `GameData` folder.
 
@@ -105,7 +142,7 @@
 * Nonstandard RemoteTech installations will no longer cause missing (a.k.a. "pink") textures.
 
 # Version 1.4.1
-## Released August 28, 2014
+**Released August 28, 2014**
 ### Features:
 * Compatible with KSP 0.24. Some part costs have changed.
 
@@ -119,7 +156,7 @@
 * Reduced logging should cause less lag.
 
 # Version 1.4.0
-## Released June 16, 2014
+**Released June 16, 2014**
 ### Features:
 * KSP-AVC Support
 * EXEC commands are now executed at the correct time in advance of the maneuver node (accounts for signal delay and vessel acceleration)
@@ -136,7 +173,7 @@
 * Fixed calculation of burn time for EXEC commands when using ModuleEnginesFX parts (eg. NASA 'Kerbodyne' engines)
 
 # Version 1.3.3
-## Released December 26, 2013
+**Released December 26, 2013**
 * 0.23 compatible;
 * Switch vessel focus on the map view, allowing easy editing of targets;
 * Flight Computer rewrite;
