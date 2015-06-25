@@ -1,3 +1,13 @@
+#Version 1.6.7
+**Released June 25, 2015**
+
+### General:
+* KSP 1.0.4 update
+
+### Bug Fixes:
+* Fixed an issue for transmitting science data in combination with ScienceAlert
+
+
 #Version 1.6.6
 **Released June 21, 2015**
 
