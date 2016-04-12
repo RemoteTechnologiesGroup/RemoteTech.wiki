@@ -5,5 +5,5 @@
 5. Update `CHANGES.md` with contents of release wiki.
 6. Update `RemoteTech.version` to the latest release info. 
 7. Edit Travis build from master: rename zip to, e.g., `RemoteTech-1.6.0.zip`. Add release name and abridged release notes. Remove pre-release flag when finished.
-8. Upload same zipfile to KerbalStuff.
+8. Upload same zipfile to Spacedock.
 9. Update forum thread.
