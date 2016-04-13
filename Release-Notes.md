@@ -1,7 +1,7 @@
 #Version 1.6.11
 **Released April 13, 2016**
 
-**Make sure you remove the old RemoteTech directory first!**
+**Make sure you remove the old GameData/RemoteTech directory first!**
 
 ### General:
 - Fix RT build process - invalid .zip contained some extra files and caused bugs
