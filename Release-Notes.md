@@ -28,6 +28,7 @@ KSP 1.1.2 update
 - Deployed antennas will now survive Hyperedit orbit changes
 - Sounding Rockets inline probe will now contain a signal processor
 - Near Future Construction Truss Octo Drone will now contain a signal processor
+- FASA Mercury Antenna Cap will now be a RemoteTech antenna
 
 # Modders
 - Added a new API Method to check whether RemoteTech is enabled or not `bool IsRemoteTechEnabled()`
