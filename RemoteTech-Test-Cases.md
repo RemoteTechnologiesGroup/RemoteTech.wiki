@@ -1,5 +1,13 @@
 # Core Functionality
 
+## Stock and RemoteTech antennas 
+
+### Vessels with probe core, no crew pod, and no antenna have No Connection
+
+### Vessels with probe core, no crew pod, and stock antenna have Connected
+
+### Vessels with probe core, no crew pod, and RemoteTech antenna have Connected
+
 ## Control status
 
 ### Vessels with no probe core, no crew pod, and no antenna have N/A
@@ -8,7 +16,7 @@
 
 ### Vessels with probe core, no crew pod, and no antenna have No Connection
 
-### Vessels with probe core, no crew pod, and antenna have Connected or D+###
+### Vessels with probe core, no crew pod, and antenna have Connected
 
 ### Vessels with no probe core, empty crew pod, and no antenna have N/A
 
@@ -16,7 +24,7 @@
 
 ### Vessels with probe core, empty crew pod, and no antenna have  No Connection
 
-### Vessels with probe core, empty crew pod, and antenna have Connected or D+###
+### Vessels with probe core, empty crew pod, and antenna have Connected
 
 ### Vessels with no probe core, full crew pod, and no antenna have N/A
 
