@@ -18,7 +18,7 @@
 
 ### Vessels with probe core, empty crew pod, and antenna have Connected or D+###
 
-### Vessels with no probe core, full crew pod, and no antenna have Local Control
+### Vessels with no probe core, full crew pod, and no antenna have N/A
 
 ### Vessels with no probe core, full crew pod, and antenna have Local Control
 
