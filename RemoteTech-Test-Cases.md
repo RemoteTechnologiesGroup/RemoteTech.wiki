@@ -88,7 +88,7 @@
 
 # Flight Computer
 
-* Vessels with local controls or connections have accesses to Flight Computer
+* Vessels with Connected status have accesses to Flight Computer
 
 * Every button in the interface is working
 
