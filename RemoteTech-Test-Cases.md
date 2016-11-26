@@ -74,4 +74,22 @@
 
 # Map View Display
 
+* Kerbin has the red dot at the location of Kerbal Space Center
+
+* Vessels with dishes only have visible cones
+
+* Vessels with omnis only have no visible cones
+
+* Connections between vessels are visible
+
+* In the omni-only mode, connections between vessels with omnis are visible
+
+* In the dish-only mode, connections between vessels with dishes are visible
+
 # Flight Computer
+
+* Vessels with local controls or connections have accesses to Flight Computer
+
+* Every button in the interface is working
+
+* Commands in the queue are persistent across several flights
