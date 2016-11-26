@@ -92,4 +92,6 @@
 
 * Every button in the interface is working
 
-* Commands in the queue are persistent across several flights
+* Commands in the queue are persistent across different time frames of a flight
+
+* Commands in the queue are consistent through Quick Save (F5)/Quick Load (F9)
