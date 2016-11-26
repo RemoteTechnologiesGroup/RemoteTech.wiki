@@ -66,6 +66,12 @@
 
 * Chains of many links have delay equal to distance/c if signal delay enabled
 
+## Contracts
+
+* At least one contract for a space station with the antenna requirement is available
+
+* At least one contract for a satellite with the antenna requirement is available
+
 # Map View Display
 
 # Flight Computer
