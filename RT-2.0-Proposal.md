@@ -58,6 +58,9 @@
   * If the antenna loses contact with its current group member, it will cycle through the group members until it finds one to which it can connect
 * [[#516](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/516)] Ability to activate a dish remotely (i.e. map view) if satellite already has a connection
   * Also, a "search mode" for unassigned but active dishes that would let them lock onto a signal pointed towards them for receiving commands
+* [[#705](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/705)] Antenna animated target tracking, like in original RT1
+  * In the original RemoteTech, there was an animated, double-jointed dish that could track a connected target
+  * [yuki] this should be possible, but would require either recovering and updating the original model or creating a new one and figuring out, how to implement this
 
 # Ideas for further RT extensions or third party mods
 
