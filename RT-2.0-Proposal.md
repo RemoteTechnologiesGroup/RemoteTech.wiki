@@ -33,7 +33,7 @@ This document describes a proposal for future Remote Tech versions built on top 
 Most packages will not have hard dependencies other than on RTCommon. This means that they can be used as separate mods if desired. Just pick and choose! For example:
 * You do not want to deal with signal delay? Just don't use RTDelay and RTCommandPlanner will simply work with delay of 0s.
 * Never liked our FlightComputer? Don't include it. You can use regular SAS buttons next to the NavBall.
-* If you're developing a mod that would benefit from signal delay, you can distribute RTDelay with it
+* If you're developing a mod that would benefit from signal delay, you can distribute RTDelay with it. No need to include the rest (except RTCommon).
 
 ## Feature Requests
 ### Present in RT2.x proposal
