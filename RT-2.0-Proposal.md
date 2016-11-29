@@ -29,6 +29,10 @@ This document describes a proposal for future Remote Tech versions built on top 
   * will provide utilities for the rest of RT code
 * __RTAntennas__ [package]
   * will contain additional antennas and their MM patches
+* __ModularCommNetPatcher__ [package]
+  * will provide an organized way for multiple mods to modify CommNet network by adding or removing links
+* __RTXDishPointing__ [package], requires ModularCommNetPatcher
+  * will provide a dish pointing feature from current RT
 
 Most packages will not have hard dependencies other than on RTCommon. This means that they can be used as separate mods if desired. Just pick and choose! For example:
 * You do not want to deal with signal delay? Just don't use RTDelay and RTCommandPlanner will simply work with delay of 0s.
