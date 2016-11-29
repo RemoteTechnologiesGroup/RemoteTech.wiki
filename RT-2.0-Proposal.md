@@ -1,5 +1,42 @@
-# Present in RT2.x proposal
+## Introduction
+This document describes a proposal for future Remote Tech versions built on top of KSP's CommNet feature. The main goal, aside from basing RT on CommNet, is to make RT modular in a way, that will make integration with other mods easier and allow modders and players alike to include only the parts they need/want.
 
+## Proposed packages and their classes
+* __RTCommandManager__ [package]
+  * will handle planned commands and their conditional execution
+  * probably does not need to provide API 
+  * Significant classes:
+    * `PlannedCommandManager` will handle all planned commands for all vessels including signal delay if present
+    * `PlannedCommand` will hold a condition and action
+* __RTCommandPlanner__ [package], requires RTCommandManager
+  * will provide interface for building planned commands from listed conditions and actions, or by capturing actions from GUI and recieving them through API
+  * will provide API for registering condition/action and autopilot providers and pushing actions
+  * Significant classes:
+    * `RTCommandApi` will provide the command and autopilot API
+    * `CommandPlanner` will handle building of planned commands (or pass them through when not planning)
+    * `CommanInterceptor` will capture stock actions performed through GUI and push then into `CommandPlanner`
+* __RTDelay__ [package]
+  * will handle all the delay calculation and keep `CommNetVessel`s signalDelay updated with current delay to a control source
+  * will provide API for reading signal delay between vessels but also for modifying the delay calculations by adding additional rules
+    * `RTDelayApi` will provide the API
+    * `DelayManager` will keep manage the delay information for the CommNet network
+* __RTFlightComputer__ [package], optionally works with RTCommandPlanner
+  * will provide the same features as in current RT (maybe limited by what the probe core's SAS can do)
+  * will be usable as a standalone mod and serve as an example of using `RTCommandApi`
+* __RTDataTransmitter__ [package]
+  * will provide `ModuleRTDataTransmitter` a version of stock `ModuleDataTransmitter` that consumes resources while the antenna is enabled and other improvements
+* __RTCommon__ [package]
+  * will provide utilities for the rest of RT code
+* __RTAntennas__ [package]
+  * will contain additional antennas and their MM patches
+
+Most packages will not have hard dependencies other than on RTCommon. This means that they can be used as separate mods if desired. Just pick and choose! For example:
+* You do not want to deal with signal delay? Just don't use RTDelay and RTCommandPlanner will simply work with delay of 0s.
+* Never liked our FlightComputer? Don't include it. You can use regular SAS buttons next to the NavBall.
+* If you're developing a mod that would benefit from signal delay, you can distribute RTDelay with it
+
+## Feature Requests
+### Present in RT2.x proposal
 * [[#26](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/26)] Ability to set up Flight Computer command queue manually
   * Set up the command queue in the flight computer before transmitting it to the craft to be executed
 * [[#42](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/42)] Execute Planned Maneuver at less than full throttle
@@ -31,8 +68,7 @@
 * [[#702](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/702)] KSP's ScenarioModule in place of `RemoteTech_Settings.cfg` in player's save folder
   * [yuki] RT2.x may not even need this. It should be used as a design guideline for storing per-game settings.
 
-# Already covered by CommNet
-
+### Already covered by CommNet
 * [[#15](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/15)] Loss of contact during reentry
   * craft on reentry could loose contact
 * [[#436](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/436)] Signal strength bar
@@ -43,8 +79,7 @@
 * [[#640](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/640)] Any plans to have more than one default ground station on Kerbin?
   * Add default stations (on base game, not through config file)
 
-# Proposed RT extension: DishPointing
-
+### Proposed RT extension: DishPointing
 * [[#27](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/27)] Revised targeting system
   * Dishes antennas - target planet; target whoever is in cone view; target a group of sats
 * [[#107](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/107)] Dish auto-targeting / Satellite recovery
@@ -62,8 +97,7 @@
   * In the original RemoteTech, there was an animated, double-jointed dish that could track a connected target
   * [yuki] this should be possible, but would require either recovering and updating the original model or creating a new one and figuring out, how to implement this
 
-# Ideas for further RT extensions or third party mods
-
+### Ideas for further RT extensions or third party mods
 * [[#17](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/17)] Add a 'frequency' feature to antennas
   * Each antenna could have a frequency setting (so it could talk only to antennas on the same freq.)
 * [[#31](https://github.com/RemoteTechnologiesGroup/RemoteTech/issues/31)] Connection diagnostics
