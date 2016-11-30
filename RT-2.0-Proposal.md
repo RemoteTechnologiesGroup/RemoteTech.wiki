@@ -2,18 +2,13 @@
 This document describes a proposal for future Remote Tech versions built on top of KSP's CommNet feature. The main goal, aside from basing RT on CommNet, is to make RT modular in a way, that will make integration with other mods easier and allow modders and players alike to include only the parts they need/want.
 
 ## Proposed packages and their classes
-* __RTCommandManager__ [package]
-  * will handle planned commands and their conditional execution
-  * probably does not need to provide API 
-  * Significant classes:
-    * `PlannedCommandManager` will handle all planned commands for all vessels including signal delay if present
-    * `PlannedCommand` will hold a condition and action
 * __RTCommandPlanner__ [package], requires RTCommandManager
   * will provide interface for building planned commands from listed conditions and actions, or by capturing actions from GUI and recieving them through API
   * will provide API for registering condition/action and autopilot providers and pushing actions
   * Significant classes:
     * `RTCommandApi` will provide the command and autopilot API
     * `CommandPlanner` will handle building of planned commands (or pass them through when not planning)
+    * `PlannedCommandManager` will handle all planned commands for all vessels including signal delay if present
     * `CommanInterceptor` will capture stock actions performed through GUI and push then into `CommandPlanner`
 * __RTDelay__ [package]
   * will handle all the delay calculation and keep `CommNetVessel`s signalDelay updated with current delay to a control source
@@ -35,6 +30,7 @@ This document describes a proposal for future Remote Tech versions built on top 
   * will provide a dish pointing feature from current RT
 
 Most packages will not have hard dependencies other than on RTCommon. This means that they can be used as separate mods if desired. Just pick and choose! For example:
+* Using kOS to control far away probes? You probably don't need RTCommandPlanner.
 * You do not want to deal with signal delay? Just don't use RTDelay and RTCommandPlanner will simply work with delay of 0s.
 * Never liked our FlightComputer? Don't include it. You can use regular SAS buttons next to the NavBall.
 * If you're developing a mod that would benefit from signal delay, you can distribute RTDelay with it. No need to include the rest (except RTCommon).
