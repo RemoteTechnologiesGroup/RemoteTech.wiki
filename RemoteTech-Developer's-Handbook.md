@@ -20,7 +20,10 @@ Below is a list of tools that might come in handy:
 
 We try to follow the [Framework Design Guidelines](https://msdn.microsoft.com/en-us/library/ms229042(v=vs.110).aspx) from Microsoft whenever possible.
 
-See also the [C# Coding Conventions (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ff926074.aspx) from Microsoft.
+See also the following documents:
+
+* [C# Coding Conventions (C# Programming Guide)](https://msdn.microsoft.com/en-us/library/ff926074.aspx) from Microsoft.
+* [.net Naming Conventions and Programming Standards - Best Practices](http://10rem.net/articles/net-naming-conventions-and-programming-standards---best-practices) for a cheat sheet.
 
 As RemoteTech is a plugin for [KSP](https://kerbalspaceprogram.com) which itself use the [Unity engine](https://unity3d.com/) you should be wary when using – notably – `foreach` loops and `LINQ` statements.
 
