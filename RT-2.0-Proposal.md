@@ -25,7 +25,8 @@ This document describes a proposal for future Remote Tech versions built on top 
 * __RTAntennas__ [package]
   * will contain additional antennas and their MM patches
 * __ModularCommNetPatcher__ [package]
-  * will provide an organized way for multiple mods to modify CommNet network by adding or removing links
+  * _May or may not be necessary. Requires further CommNet investigation_
+  * will provide an organized way for multiple mods to modify CommNet network by adding or removing links and other changes
 * __RTXDishPointing__ [package], requires ModularCommNetPatcher
   * will provide a dish pointing feature from current RT
 
