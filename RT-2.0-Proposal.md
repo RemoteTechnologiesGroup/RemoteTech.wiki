@@ -3,40 +3,59 @@ This document describes a proposal for future Remote Tech versions built on top 
 
 This modular architecture enables third-party developers to integrate some of these modules into their mods, and allows players to choose the features of RemoteTech they need or want. To put it simply, think of each RT module as an independent program with a given input and an expected output. Similar to the Unix's pipeline sequence, some of the "programs" work in a cooperating manner to produce an increasingly complex output.
 
-## Proposed packages and their classes
-* __RTCommandPlanner__ [package], requires RTCommandManager
-  * will provide interface for building planned commands from listed conditions and actions, or by capturing actions from GUI and recieving them through API
-  * will provide API for registering condition/action and autopilot providers and pushing actions
-  * Significant classes:
-    * `RTCommandApi` will provide the command and autopilot API
-    * `CommandPlanner` will handle building of planned commands (or pass them through when not planning)
-    * `PlannedCommandManager` will handle all planned commands for all vessels including signal delay if present
-    * `CommanInterceptor` will capture stock actions performed through GUI and push then into `CommandPlanner`
-* __RTDelay__ [package]
-  * will handle all the delay calculation and keep `CommNetVessel`s signalDelay updated with current delay to a control source
-  * will provide API for reading signal delay between vessels but also for modifying the delay calculations by adding additional rules
-    * `RTDelayApi` will provide the API
-    * `DelayManager` will keep manage the delay information for the CommNet network
-* __RTFlightComputer__ [package], optionally works with RTCommandPlanner
-  * will provide the same features as in current RT (maybe limited by what the probe core's SAS can do)
-  * will be usable as a standalone mod and serve as an example of using `RTCommandApi`
-* __RTDataTransmitter__ [package]
-  * will provide `ModuleRTDataTransmitter` a version of stock `ModuleDataTransmitter` that consumes resources while the antenna is enabled and other improvements
-* __RTCommon__ [package]
-  * will provide utilities for the rest of RT code
-* __RTAntennas__ [package]
-  * will contain additional antennas and their MM patches
-* __ModularCommNetPatcher__ [package]
-  * _May or may not be necessary. Requires further CommNet investigation_
-  * will provide an organized way for multiple mods to modify CommNet network by adding or removing links and other changes
-* __RTXDishPointing__ [package], requires ModularCommNetPatcher
-  * will provide a dish pointing feature from current RT
+## Proposed modules and their classes
 
-Most packages will not have hard dependencies other than on RTCommon. This means that they can be used as separate mods if desired. Just pick and choose! For example:
-* Using kOS to control far away probes? You probably don't need RTCommandPlanner.
-* You do not want to deal with signal delay? Just don't use RTDelay and RTCommandPlanner will simply work with delay of 0s.
-* Never liked our FlightComputer? Don't include it. You can use regular SAS buttons next to the NavBall.
-* If you're developing a mod that would benefit from signal delay, you can distribute RTDelay with it. No need to include the rest (except RTCommon).
+The list of modules is outlined as follows.
+* __RTCommandPlanner__
+  * An interface to build a queue of planned commands (timed and passive) from a list of conditions and actions or by catching player's actions on particular parts
+  * Provide an interface for third-party parts to register conditions and actions
+  * Provide an interface for third-party mods to retrieve the queue of commands for their own uses (autopilot provider)
+  * A third-party mod can use this module to obtain a queue of commands for its own use
+  * Significant classes:
+    * `RTCommandAPI` provides the third-party parts and mods
+    * `CommandPlanner` handles the building of planned commands (or pass them through when not planning)
+    * `PlannedCommandManager` executes a queue of planned commands on each eligible vessel (taking the optional signal delay into account)
+    * `CommandInterceptor` captures player's actions on parts and passes them to `CommandPlanner`
+
+* __RTDelay__
+  * Perform all the delay calculations of every eligible vessel, not just the active vessel at one time
+  * Update the `signalDelay` variable of the stock `CommNetVessel` class
+  * Provide an interface for querying on the signal delay between vessels and modifying the delay calculations through some rules
+    * `RTDelayAPI` supplies the APIs of the said interface
+    * `DelayManager` manages and updates the delay information of vessels on the CommNet network
+
+* __RTFlightComputer__
+  * Optionally work with RTCommandPlanner by passing commands from the interface
+  * Contain the same set of features as RemoteTech 1.x (Execute a maneuver node, SAS buttons, manual aiming eg)
+  * Provide an interface for third-party mods, included RT's modules, to obtain some orbital/altitude information of a vessel
+
+* __ModuleRTDataTransmitter__
+  * An extension of `ModuleDataTransmitter` found in KSP's stock antennas
+  * An antenna consumes resources in an active state, even when a player wraps the time
+  * Other improvements are to be determined later
+
+* __RTCommon__
+  * Supply utilities for RemoteTech modules to consume
+  * The utilities include the interface windows, user settings, antenna-range models and internal CommNet interactions
+
+* __RTAntennas__
+  * Non-coding module of antennas, depending on the `Module Manager` mod
+  * MM patches for KSP's stock antennas
+  * Additional RemoteTech antennas of longer ranges and their MM patches
+
+* __ModularCommNetPatcher__
+  * An investigation into CommNet is under way to determine how moddability CommNet is and whether this module is required.
+  * Provide an interface for third-party mods, included RT's modules, to extend or modify CommNet's components such as CommLink, CommNode and CommNetwork classes
+
+* __RTDishPointing__
+  * Depend on ModularCommNetPatcher
+  * Provide the dish aiming feature, as RemoteTech 1.x does so
+
+Most of the modules are self-contained and reside onto RTCommon. Just choose and install as separate mods! For example:
+* Using kOS to automate your probes? You probably don't need RTCommandPlanner.
+* Don't like the signal delay? Omit RTDelay and RTCommandPlanner will receive your commands instantly.
+* Our FlightComputer is unnecessary? Omit it and press the SAS buttons next to the NavBall.
+* If you're developing a mod that would benefit from signal delay, you can include RTDelay and its dependencies into yours.
 
 ## Feature Requests
 ### Present in RT2.x proposal
