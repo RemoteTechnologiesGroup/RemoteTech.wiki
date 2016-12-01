@@ -11,7 +11,7 @@ The list of modules is outlined as follows.
   * Provide an interface for third-party parts to register conditions and actions
   * Provide an interface for third-party mods to retrieve the queue of commands for their own uses (autopilot provider)
   * Significant classes:
-    * `RTCommandAPI` provides the third-party parts and mods
+    * `RTCommandAPI` provides APIs for the third-party parts and mods
     * `CommandPlanner` handles the building of planned commands (or pass them through when not planning)
     * `PlannedCommandManager` executes a queue of planned commands on each eligible vessel (taking the optional signal delay into account)
     * `CommandInterceptor` captures player's actions on parts and passes them to `CommandPlanner`
