@@ -10,7 +10,6 @@ The list of modules is outlined as follows.
   * An interface to build a queue of planned commands (timed and passive) from a list of conditions and actions or by catching player's actions on particular parts
   * Provide an interface for third-party parts to register conditions and actions
   * Provide an interface for third-party mods to retrieve the queue of commands for their own uses (autopilot provider)
-  * A third-party mod can use this module to obtain a queue of commands for its own use
   * Significant classes:
     * `RTCommandAPI` provides the third-party parts and mods
     * `CommandPlanner` handles the building of planned commands (or pass them through when not planning)
