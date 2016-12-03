@@ -17,15 +17,16 @@ The list of modules is outlined as follows.
     * `CommandInterceptor` captures player's actions on parts and passes them to `CommandPlanner`
 
 * __RTDelay__
-  * Perform all the delay calculations of every eligible vessel, not just the active vessel at one time
-  * Update the `signalDelay` variable of the stock `CommNetVessel` class
-  * Provide an interface for querying on the signal delay between vessels and modifying the delay calculations through some rules
+  * KSP's CommNetVessel class has the unused `signalDelay` variable of default 0
+  * Update the `signalDelay` variable of every eligible vessel based on its connection path to a control source (ground station or command station)
+  * Provide an interface for queries (with some arguments like `delayIfNoResponse=0`) on a particular vessel, and modifying some rules for the delay calculations
     * `RTDelayAPI` supplies the APIs of the said interface
     * `DelayManager` manages and updates the delay information of vessels on the CommNet network
 
 * __RTFlightComputer__
   * Optionally work with RTCommandPlanner by passing commands from the interface
   * Contain the same set of features as RemoteTech 1.x (Execute a maneuver node, SAS buttons, manual aiming eg)
+  * Restrict the functions of FlightComputer to a host probe's abilities (like a basic probe shouldn't perform every SAS button)
   * Provide an interface for third-party mods, included RT's modules, to obtain some orbital/altitude information of a vessel
 
 * __ModuleRTDataTransmitter__
