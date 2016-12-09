@@ -54,7 +54,7 @@
 
 * Dish connection range depends on receiver in root range model
 
-* Cannot connect to KSC beyond 75,000 km (i.e. Mission Control's omni range) in standard range model
+* Cannot connect to KSC beyond 75,000 km (i.e. Mission Control's max range) in standard range model
 
 * KSC connection depends on transmitter range in root range model
 
