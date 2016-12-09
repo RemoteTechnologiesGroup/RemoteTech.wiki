@@ -66,13 +66,15 @@
 
 * Chains of many links have delay equal to distance/c if signal delay enabled
 
+* Able to start and complete a transmission of science data (adding to the KSC's science resource)
+
 ## Contracts
 
 * At least one contract for a space station with the antenna requirement is available
 
 * At least one contract for a satellite with the antenna requirement is available
 
-# Map View Display
+## Map View Display
 
 * Kerbin has the red dot at the location of Kerbal Space Center
 
@@ -86,7 +88,7 @@
 
 * In the dish-only mode, connections between vessels with dishes are visible
 
-# Flight Computer
+## Flight Computer
 
 * Vessels with Connected status have accesses to Flight Computer
 
