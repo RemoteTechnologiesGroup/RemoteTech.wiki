@@ -388,6 +388,28 @@ Warning
     - Satellites with only CommNet antennas.
     - Do not try to mix both: we won't fix these problems with *this* version of RemoteTech.
 
+***
+
+# Version 1.7.2
+**Released December 10, 2016**
+
+KSP 1.1.3 update
+
+# General
+
+What's New?
+===========
+
+**Note: This is a maintenance release with back-ported patches from the 1.8.x branch**
+
+- Antenna range multiplier option slider is no longer snapped to 0 or 1. [#594]
+- Fixed a NRE spamming issue while transmitting science. [#613]
+- Fixed an old bug when science didn't transmit correctly despite UI displaying
+    that 100% was transmitted. [#667; #675]
+- Option sliders (in option window) are rounded to 2 decimal places.
+
+***
+
 #Version 1.7.1
 **Released July 2, 2016**
 
