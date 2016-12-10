@@ -1,17 +1,26 @@
-# Quick Access
+# Latest Releases
+
+|      Release Notes      | Release Date | KSP Version | Downloads   |
+|:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       | [1.8.3](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.3)            |
+| [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
+
+***
+
+# Release Notes - Quick Access
 
 **Notes**:
 * **Dates** are in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format.
-* **Backport** column indicates patches that were back-ported to an older release.
-    * e.g. The 1.7.2 release integrates patches from the 1.8.3 release but for an older version of KSP.
+* **`Back-port`** column indicates patches that were back-ported to an older release.
+    * e.g. The 1.7.2 release integrates patches from the 1.8.3 release but it targets an older version of KSP.
 
-|         Version         | Release Date | KSP Version | BackPort    |
+|         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.3](#version-183)   | 2016-12-11   | 1.2.2       |             |
+| [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       |             |
 | [1.8.2](#version-182)   | 2016-11-27   | 1.2.1       |             |
 | [1.8.1](#version-181)   | 2016-11-19   | 1.2.1       |             |
 | [1.8.0](#version-180)   | 2016-11-10   | 1.2.0       |             |
-| [1.7.2](#version-172)   | 2016-12-11   | 1.1.3       |  X [1.8.3]  |
+| [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       |    1.8.3    |
 | [1.7.1](#version-171)   | 2016-07-02   | 1.1.3       |             |
 | [1.7.0](#version-170)   | 2016-05-06   | 1.1.2       |             |
 | [1.6.11](#version-1611) | 2016-04-13   | 1.1.0       |             |
