@@ -6,7 +6,8 @@ To put it simply, think of each RT module as an independent program with a given
 ## Proposed modules and their classes
 
 The list of modules is outlined as follows.
-* __RTCommandPlanner__
+* __RemoteTech-CommandHandler__
+  * Ability to build a queue of commands
   * An interface to build a queue of planned commands from a list of conditions (including time, velocity and others) and actions or by catching player's actions on particular parts
   * Provide an interface for third-party mods to register conditions and actions
   * Provide an interface for third-party mods to register their autopilot and receive piloting commands (instead of stock autopilot)
@@ -16,7 +17,7 @@ The list of modules is outlined as follows.
     * `PlannedCommandManager` executes a queue of planned commands on each eligible vessel, taking the optional signal delay into account
     * `CommandInterceptor` captures player's actions on parts and passes them to `CommandPlanner`
 
-* __RTDelay__
+* __RemoteTech-Delay__
   * KSP's `CommNetVessel` has an unused `signalDelay` variable (defaults to 0) for modders to use.
   * Update the `signalDelay` variable of every eligible vessel based on its connection path to a control source (ground station or command station)
   * Provide an interface for other mods to do more specific queries (control delay for any vessel, signal delay between arbitrary nodes in the network, etc.)
@@ -25,27 +26,27 @@ The list of modules is outlined as follows.
     * `RTDelayAPI` supplies the APIs as described above
     * `DelayManager` calculates and updates the delay information of vessels in the CommNet network
 
-* __RTFlightComputer__
-  * Optionally work with RTCommandPlanner by passing commands into API (instead of directly to stock autopilot)
+* __RemoteTech-FlightComputer__
+  * Optionally work with RT-CommandHandler by passing commands into API (instead of directly to stock autopilot)
   * Contain the same set of features as RemoteTech 1.x (Execute a maneuver node, SAS buttons, manual aiming etc.)
   * Restrict the functions of FlightComputer to a host probe's abilities (like a basic probe shouldn't perform every SAS button)
   * Provide an interface for third-party mods, included RT's modules, to obtain some orbital/altitude information of a vessel
 
-* __RTTransmitter__
+* __RemoteTech-Transmitter__
   * Provide a part module `ModuleRTDataTransmitter` that is an extension of `ModuleDataTransmitter` used by stock antennas
   * An antenna constantly consumes resources when set to active (just like in RT1.x)
   * Other improvements are to be determined later
 
-* __RTCommon__
+* __RemoteTech-Common__
   * Supply utilities for RemoteTech modules to consume
   * The utilities include the interface windows, user settings, antenna-range models(?) and internal CommNet interactions(?)
 
-* __RTAntennas__
+* __RemoteTech-Antennas__
   * Non-coding module of antennas, depending on the `Module Manager` mod
   * MM patches for KSP's stock antennas
   * Additional RemoteTech antennas of various ranges and their MM patches
 
-* __RTDishPointing__
+* __RemoteTech-DishPointing__
   * May depend on `ModularCommNetPatcher`
   * Provide the dish aiming feature, just like in RemoteTech 1.x
 
