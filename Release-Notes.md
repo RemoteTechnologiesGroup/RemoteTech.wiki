@@ -54,7 +54,7 @@
 
 ***
 
-# version 1.8.4
+# Version 1.8.4
 **Released January 09, 2017**
 
 What's New?
@@ -70,7 +70,7 @@ Fixed Issues
 ------------
 
 * Issue #698: Conflict of the extend/retract state of an antenna in editor. [requested by: sviat9440] [dev: YamoriYuki]
-* Issue #710: Flight Computer on a target-designated celestial body. [requested by: TaxiService ] [dev: TaxiService ]
+* Issue #710: Flight Computer on a target-designated celestial body. [requested by: TaxiService] [dev: TaxiService ]
 
 Pull Requests
 -------------
