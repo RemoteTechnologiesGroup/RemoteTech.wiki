@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       | [1.8.3](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.3)            |
+| [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       | [1.8.4](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.4)            |
 | [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       |             |
 | [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       |             |
 | [1.8.2](#version-182)   | 2016-11-27   | 1.2.1       |             |
 | [1.8.1](#version-181)   | 2016-11-19   | 1.2.1       |             |
@@ -51,6 +52,31 @@
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
 
+***
+
+# version 1.8.4
+**Released January 09, 2017**
+
+What's New?
+===========
+
+* Fix conflict for the extend / retract state of an antenna in editor.
+* Fix for flight computer keeps pointing to the orbital prograde when targeting a celestial body.
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #698: Conflict of the extend/retract state of an antenna in editor. [requested by: sviat9440] [dev: YamoriYuki]
+* Issue #710: Flight Computer on a target-designated celestial body. [requested by: TaxiService ] [dev: TaxiService ]
+
+Pull Requests
+-------------
+
+* PR #679: Config for Ven's Stock Part Revamp Antennas [issuer: icedown] 
+    * Status: closed due to duplicate #662.
 ***
 
 # Version 1.8.3
