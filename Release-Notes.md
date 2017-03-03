@@ -66,12 +66,11 @@ What's New?
 
 * Fixed a bug where science data wasn't completely transmitted in some circumstances [Issue #714 and PR #715]
 * Added a new visual filter of displaying all satellites' working connections
-* Performance tuning on network rendering
-* Fixed too verbose APIs [Issue #716]
-* Removed the PSD file for the multi-path filter (can still be retrieved from the github archives)
+* Reduced the verbose logging of RT's APIs [Issue #716]
 * Updated ModuleManager to 2.7.5 version
-* Fixed a problem where mission control origin was not located on Kerbin when using some Kopernicus maps [Issue #718]
-* Fixed a problem where commands from SAS were not delayed properly [Issue #663]
+* Fixed a problem where the Mission Control is not on Kerbin when using some Kopernicus maps [Issue #718]
+* Fixed a problem where commands from stock SAS were not delayed properly [Issue #663]
+* KSP's autopilot operates properly in presence of big signal delay
 
 Detailed Changelog
 ==================
