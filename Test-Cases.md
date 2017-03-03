@@ -92,7 +92,9 @@
 
 * Vessels with Connected status have accesses to Flight Computer
 
-* Every button in the interface is working
+* Every stock autopilot command is delayed by the connection distance
+
+* Every button in the FC interface is working
 
 * Commands in the queue are persistent across different time frames of a flight
 
