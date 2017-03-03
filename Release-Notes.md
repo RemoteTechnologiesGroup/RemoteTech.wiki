@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       | [1.8.4](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.4)            |
+| [1.8.5](#version-185)   | 2017-03-03   | 1.2.2       | [1.8.5](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.5)            |
 | [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.5](#version-185)   | 2017-03-03   | 1.2.2       |             |
 | [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       |             |
 | [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       |             |
 | [1.8.2](#version-182)   | 2016-11-27   | 1.2.1       |             |
@@ -51,6 +52,42 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+
+***
+
+# Version 1.8.5
+**Released March 03, 2017**
+
+Kudos to TaxiService and YamoriYuki for their help on maintaining RemoteTech! :heart:
+
+What's New?
+===========
+
+* Fixed a bug where science data wasn't completely transmitted in some circumstances [Issue #714 and PR #715]
+* Added a new visual filter of displaying all satellites' working connections
+* Performance tuning on network rendering
+* Fixed too verbose APIs [Issue #716]
+* Removed the PSD file for the multi-path filter (can still be retrieved from the github archives)
+* Updated ModuleManager to 2.7.5 version
+* Fixed a problem where mission control origin was not located on Kerbin when using some Kopernicus maps [Issue #718]
+* Fixed a problem where commands from SAS were not delayed properly [Issue #663]
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #663: Commands from SAS are not delayed [requested by: dtondo]
+* Issue #714: Sending whole science amount at the end instead of just a small delta amount. [requested by: rsparkyc]
+* Issue #716: Logging connection state [requested by: diomeda]
+* Issue #718: Mission Control Origin Point not Located On Kerbin when using some Kopernicus maps [requested by: mikeloeven]
+
+Pull Requests
+-------------
+
+* PR #715: Sending whole science amount at the end instead of just a small delta amount [PR by: rsparkyc]
 
 ***
 
