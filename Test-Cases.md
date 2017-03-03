@@ -92,10 +92,16 @@
 
 * Vessels with Connected status have accesses to Flight Computer
 
-* Every stock autopilot command is delayed by the connection distance
-
 * Every button in the FC interface is working
 
 * Commands in the queue are persistent across different time frames of a flight
 
 * Commands in the queue are consistent through Quick Save (F5)/Quick Load (F9)
+
+## Signal Delay
+
+* Every stock autopilot command is delayed
+
+* Every Flight Computer command is delayed
+
+* Every Part-Action command is delayed
