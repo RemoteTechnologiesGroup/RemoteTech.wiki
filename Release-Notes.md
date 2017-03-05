@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.5](#version-185)   | 2017-03-03   | 1.2.2       | [1.8.5](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.5)            |
+| [1.8.6](#version-186)   | 2017-03-05   | 1.2.2       | [1.8.6](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.6)            |
 | [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.6](#version-186)   | 2017-03-04   | 1.2.2       |             |
 | [1.8.5](#version-185)   | 2017-03-03   | 1.2.2       |             |
 | [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       |             |
 | [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       |             |
@@ -52,6 +53,26 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.6
+**Released March 04, 2017**
+
+This is a hotfix release :bug:
+
+What's New?
+===========
+
+* Fixed a problem when a not found Mission Control station would lead to a massive log spam  [Issue #719]
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #719: Spam of "found and load save settings" that reduce performance. [requested b:y GonDragon]
 
 
 ***
