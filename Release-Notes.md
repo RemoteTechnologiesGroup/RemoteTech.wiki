@@ -16,7 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.6](#version-186)   | 2017-03-04   | 1.2.2       |             |
+| [1.8.6](#version-186)   | 2017-03-05   | 1.2.2       |             |
 | [1.8.5](#version-185)   | 2017-03-03   | 1.2.2       |             |
 | [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       |             |
 | [1.8.3](#version-183)   | 2016-12-10   | 1.2.2       |             |
@@ -57,7 +57,7 @@
 ***
 
 # Version 1.8.6
-**Released March 04, 2017**
+**Released March 05, 2017**
 
 This is a hotfix release :bug:
 
@@ -73,7 +73,6 @@ Fixed Issues
 ------------
 
 * Issue #719: Spam of "found and load save settings" that reduce performance. [requested b:y GonDragon]
-
 
 ***
 
