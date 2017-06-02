@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.6](#version-186)   | 2017-03-05   | 1.2.2       | [1.8.6](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.6)            |
+| [1.8.7](#version-187)   | 2017-06-02   | 1.3.0       | [1.8.7](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.7)            |
 | [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.7](#version-187)   | 2017-06-02   | 1.3.0       |             |
 | [1.8.6](#version-186)   | 2017-03-05   | 1.2.2       |             |
 | [1.8.5](#version-185)   | 2017-03-03   | 1.2.2       |             |
 | [1.8.4](#version-184)   | 2017-01-09   | 1.2.2       |             |
@@ -53,6 +54,29 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.7
+**Released June 02, 2017**
+
+What's New?
+===========
+
+* RT mod can now be dynamically found [Issue #722]
+* Expose the clamp limits on omni and dish ranges in the setting cfg
+* Fix throttle loss when toggling SAS on a probe controlled craft [Issue #723]
+* Add few improvements in the interaction between Flight Computer and KSP's Autopilot
+* Update ModuleManager DLL for KSP 1.3
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #722: Fix issue on RT mod being on different directory in GameData. [requested by: Potato-God1]
+* Issue #723: Throttle lose when SAS on, on a probe controlled craft [requested by: Eckee]
 
 ***
 
