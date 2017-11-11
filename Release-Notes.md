@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.8](#version-188)   | 2017-09-03   | 1.3.0       | [1.8.8](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.8)            |
+| [1.8.9](#version-189)   | 2017-11-11   | 1.3.1       | [1.8.9](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.9)            |
 | [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.9](#version-189)   | 2017-11-11   | 1.3.1       |             |
 | [1.8.8](#version-188)   | 2017-09-03   | 1.3.0       |             |
 | [1.8.7](#version-187)   | 2017-06-02   | 1.3.0       |             |
 | [1.8.6](#version-186)   | 2017-03-05   | 1.2.2       |             |
@@ -55,6 +56,36 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.9
+**Released November 11, 2017**
+
+What's New?
+===========
+
+* Functionality of relaying connection signals through a designated probe core (For third-party mods) [Issue #532]
+* Modernised the PID controller in both orbital and rover modes [Issue #674]
+* Added two new power commands to hibernate (probe hibernation and antenna shutdown) and wake up [Issue #739]
+* Added support for VDS Hullcam's probe core [PR #531]
+* Added support for the drone core of Mark IV Spaceplane System [PR #672]
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #532: Request: Non-Relay ModuleSPU [requested by: NathanKell]
+* Issue #674: The rover steering and throttle PID's need work [requested by: mferrie]
+* Issue #739: Feature Request: Resource locking control [requested by: AkiraR]
+
+Pull Requests
+-------------
+
+* PR #531: VDS Hullcam Support [PR by: schnip]
+* PR #672: RemoteTech Compatibility Patch For Mark IV Spaceplane System [PR by: Sandriell]
 
 ***
 
