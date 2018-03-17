@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.9](#version-189)   | 2017-11-11   | 1.3.1       | [1.8.9](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.9)            |
+| [1.8.10](#version-1810)   | 2018-03-18   | 1.4.1       | [1.8.10](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.10)            |
 | [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.10](#version-1810)   | 2018-03-18   | 1.4.1       |             |
 | [1.8.9](#version-189)   | 2017-11-11   | 1.3.1       |             |
 | [1.8.8](#version-188)   | 2017-09-03   | 1.3.0       |             |
 | [1.8.7](#version-187)   | 2017-06-02   | 1.3.0       |             |
@@ -56,6 +57,35 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.10
+**Released March 18, 2018**
+
+What's New?
+===========
+
+* Compiled for KSP 1.4.1
+* Update ModuleManager to 3.0.5
+* Upsize RT App icon dimensions
+* Add a new cheat for line of sight [PR #743]
+* Delay joystick inputs with signal delay enabled [Issue #742]
+* Fix zero-throttle bug in presence of Realism Overhaul mod [Issue #744]
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #742: Joystick can bypass Signal delay [requested by: Domi1993]
+* Issue #744: Zero throttle bug when launching a probe rocket (RO mod) [requested by: multiple posters]
+
+Pull Requests
+-------------
+
+* PR #743: Add cheat option to ignore line-of-sight requirements [PR by: pianojosh]
 
 ***
 
