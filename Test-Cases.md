@@ -105,3 +105,11 @@
 * Every Flight Computer command is delayed
 
 * Every Part-Action command is delayed
+
+# Expected user scenarios
+
+## Launching
+
+* Launch a probe rocket to an orbit
+
+* Launch a manned rocket to an orbit
