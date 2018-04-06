@@ -2,8 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.10.1](#version-18101)   | 2018-03-18   | 1.4.1       | [1.8.10.1](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.10.1)            |
-| [1.7.2](#version-172)   | 2016-12-10   | 1.1.3       | [1.7.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.7.2)            |
+| [1.8.10.2](#version-18102)   | 2018-04-06   | 1.4.2       | [1.8.10.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.10.2)            |
 
 ***
 
@@ -16,6 +15,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.10.2](#version-18102)   | 2018-04-06   | 1.4.2       |             |
 | [1.8.10.1](#version-18101)   | 2018-03-18   | 1.4.1       |             |
 | [1.8.10](#version-1810)   | 2018-03-18   | 1.4.1       |             |
 | [1.8.9](#version-189)   | 2017-11-11   | 1.3.1       |             |
@@ -58,6 +58,26 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.10.2
+**Released April 06, 2018**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.4.2
+* Changes to PID controller on the edge case of very low ratio of Torque to Moment of Inertia 
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
 
 ***
 
