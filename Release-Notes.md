@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.10.2](#version-18102)   | 2018-04-06   | 1.4.2       | [1.8.10.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.10.2)            |
+| [1.8.10.3](#version-18103)   | 2018-04-10   | 1.4.2       | [1.8.10.3](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.10.3)            |
 
 ***
 
@@ -15,6 +15,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.10.3](#version-18103)   | 2018-04-10   | 1.4.2       |             |
 | [1.8.10.2](#version-18102)   | 2018-04-06   | 1.4.2       |             |
 | [1.8.10.1](#version-18101)   | 2018-03-18   | 1.4.1       |             |
 | [1.8.10](#version-1810)   | 2018-03-18   | 1.4.1       |             |
@@ -58,6 +59,25 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.10.3
+**Released April 10, 2018**
+
+What's New?
+===========
+
+* Add modder API for radio blackout on a target RemoteTech vessel
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
 
 ***
 
