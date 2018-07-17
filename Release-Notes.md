@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.11](#version-1811)   | 2018-05-18   | 1.4.3       | [1.8.11](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.11)            |
+| [1.8.12](#version-1812)   | 2018-07-17   | 1.4.4       | [1.8.12](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.11)            |
 | [1.8.11.131](#version-1811131)   | 2018-06-18   | 1.3.1       | [1.8.11.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.11.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.12](#version-1812)   | 2018-07-17   | 1.4.4       |             |
 | [1.8.11.131](#version-1811131)   | 2018-06-18   | 1.3.1       |  1.8.11       |
 | [1.8.11](#version-1811)   | 2018-05-18   | 1.4.3       |             |
 | [1.8.10.3](#version-18103)   | 2018-04-10   | 1.4.2       |             |
@@ -62,6 +63,28 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.12
+**Released July 17, 2018**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.4.4
+* Automatic antenna shutdown and re-activation based on power thresholds (thanks to rsparkyc's AntennaPowerSaver)
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #451: Automatic hibernation when power low [requested by: ec429]
+
+Pull Requests
+-------------
 
 ***
 
