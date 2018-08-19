@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.8.12](#version-1812)   | 2018-07-17   | 1.4.4       | [1.8.12](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.11)            |
+| [1.8.13](#version-1813)   | 2018-08-19   | 1.4.5       | [1.8.13](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.13)            |
 | [1.8.11.131](#version-1811131)   | 2018-06-18   | 1.3.1       | [1.8.11.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.11.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.13](#version-1813)   | 2018-08-19   | 1.4.5       |             |
 | [1.8.12](#version-1812)   | 2018-07-17   | 1.4.4       |             |
 | [1.8.11.131](#version-1811131)   | 2018-06-18   | 1.3.1       |  1.8.11       |
 | [1.8.11](#version-1811)   | 2018-05-18   | 1.4.3       |             |
@@ -63,6 +64,38 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.13
+**Released August 19, 2018**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.4.5
+* Tightened the precision of Flight Computer commands' extra delay 
+* Resolved ambiguous wording of antenna deployment/retraction in Editor
+* Modernised and streamlined csproj
+* Switched to KSP's coloruful console message style
+* New API methods for connections and vessels
+* Resolved the material error on signal lines
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #661: RT-C tries to execute node too early? [requested by: WildLynxDev]
+* Issue #693: Error when signal lines are shown in a map or in the tracking station [requested by: jarosm]
+* Issue #752: Status near PAW buttons is not actually, is what happens when clicked [requested by: Gordon-Dry]
+
+Pull Requests
+-------------
+
+* PR #753: Building with Visual Studio [PR by: PiezPiedPy]
+* PR #754: API methods primarily to support Kerbalism but can be used by others [PR by: PiezPiedPy]
 
 ***
 
