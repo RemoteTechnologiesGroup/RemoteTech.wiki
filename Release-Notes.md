@@ -3,7 +3,7 @@
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
 | [1.8.13](#version-1813)   | 2018-08-19   | 1.4.5       | [1.8.13](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.13)            |
-| [1.8.11.131](#version-1811131)   | 2018-06-18   | 1.3.1       | [1.8.11.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.11.131)            |
+| [1.8.13.131](#version-1813131)   | 2018-08-19   | 1.3.1       | [1.8.13.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.8.13.131)            |
 
 ***
 
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.8.13.131](#version-1813131)   | 2018-08-19   | 1.3.1       |  1.8.13       |
 | [1.8.13](#version-1813)   | 2018-08-19   | 1.4.5       |             |
 | [1.8.12](#version-1812)   | 2018-07-17   | 1.4.4       |             |
 | [1.8.11.131](#version-1811131)   | 2018-06-18   | 1.3.1       |  1.8.11       |
@@ -64,6 +65,25 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.8.13.131
+**Released August 19, 2018**
+
+What's New?
+===========
+
+* Recompiled RemoteTech 1.8.13 for KSP 1.3.1 due to the significant number of players
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
 
 ***
 
