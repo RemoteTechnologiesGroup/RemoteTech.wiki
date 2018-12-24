@@ -2,9 +2,8 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.0](#version-190)   | 2018-10-29   | 1.5.1       | [1.9.0](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.0)            |
-| [1.9.0.145](#version-190145)   | 2018-10-29   | 1.4.5       | [1.9.0.145](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.0.145)            |
-| [1.9.0.131](#version-190131)   | 2018-10-29   | 1.3.1       | [1.9.0.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.0.131)            |
+| [1.9.1](#version-191)   | 2018-12-24   | 1.5.1       | [1.9.1](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.1)            |
+| [1.9.1.131](#version-191131)   | 2018-12-24   | 1.3.1       | [1.9.1.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.1.131)            |
 
 ***
 
@@ -17,6 +16,8 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.1](#version-191)   | 2018-12-24   | 1.5.1       |             |
+| [1.9.1.131](#version-191131)   | 2018-12-24   | 1.3.1       |  1.9.1       |
 | [1.9.0](#version-190)   | 2018-10-29   | 1.5.1       |             |
 | [1.9.0.145](#version-190145)   | 2018-10-29   | 1.4.5       |  1.9.0       |
 | [1.9.0.131](#version-190131)   | 2018-10-29   | 1.3.1       |  1.9.0       |
@@ -69,6 +70,51 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.1.131
+**Released December 24, 2018**
+
+What's New?
+===========
+
+* Recompiled RemoteTech 1.9.1 for KSP 1.3.1
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
+
+***
+
+# Version 1.9.1
+**Released December 24, 2018**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.6
+* Update ModuleManager to 3.1.1
+* Fixed critical bug of Flight Computer executing timed commands wrongly
+* Fixed syntax error in RemoteTech's MM patch for RLA Probes
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #781: Signal delay timer error when executing timed commands. [requested by: DrToonhattan]
+
+Pull Requests
+-------------
+
+* PR #779: RLA syntax error [PR by: Gordon-Dry]
 
 ***
 
