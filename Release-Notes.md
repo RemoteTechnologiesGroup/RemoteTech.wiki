@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.1](#version-191)   | 2018-12-24   | 1.5.1       | [1.9.1](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.1)            |
+| [1.9.2](#version-192)   | 2019-04-14   | 1.7       | [1.9.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.2)            |
 | [1.9.1.131](#version-191131)   | 2018-12-24   | 1.3.1       | [1.9.1.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.1.131)            |
 
 ***
@@ -16,7 +16,8 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.1](#version-191)   | 2018-12-24   | 1.5.1       |             |
+| [1.9.2](#version-192)   | 2019-04-14   | 1.7       |             |
+| [1.9.1](#version-191)   | 2018-12-24   | 1.6       |             |
 | [1.9.1.131](#version-191131)   | 2018-12-24   | 1.3.1       |  1.9.1       |
 | [1.9.0](#version-190)   | 2018-10-29   | 1.5.1       |             |
 | [1.9.0.145](#version-190145)   | 2018-10-29   | 1.4.5       |  1.9.0       |
@@ -70,6 +71,30 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.2
+**Released April 14, 2019**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.7
+* Updated ModuleManager to 4.0.2
+* Support for Restock and RestockPlus Antennas
+* Fixed Editor error of cross-section profiles on RemoteTech antennas
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
+
+* PR #788: RestockPlus Antenna Support [PR by: xdreaper15]
 
 ***
 
