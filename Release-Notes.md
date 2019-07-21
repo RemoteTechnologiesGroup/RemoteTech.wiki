@@ -2,8 +2,8 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.2](#version-192)   | 2019-04-14   | 1.7       | [1.9.2](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.2)            |
-| [1.9.1.131](#version-191131)   | 2018-12-24   | 1.3.1       | [1.9.1.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.1.131)            |
+| [1.9.3](#version-193)   | 2019-07-21   | 1.7.3       | [1.9.3](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3)            |
+| [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
 
@@ -16,6 +16,8 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.3](#version-193)   | 2019-07-21   | 1.7.3       |             |
+| [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       |  1.9.3       |
 | [1.9.2](#version-192)   | 2019-04-14   | 1.7       |             |
 | [1.9.1](#version-191)   | 2018-12-24   | 1.6       |             |
 | [1.9.1.131](#version-191131)   | 2018-12-24   | 1.3.1       |  1.9.1       |
@@ -71,6 +73,58 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.3.131
+**Released July 21, 2019**
+
+What's New?
+===========
+
+* Recompiled RemoteTech 1.9.3 for KSP 1.3.1
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
+
+***
+
+# Version 1.9.3
+**Released July 21, 2019**
+
+What's New?
+===========
+
+* Compiled for KSP 1.7.3
+* Applied MissionControlRangeMultiplier to unused Mission Control Dish Antennas
+* Fixed UpgradeableDish and UpgradeableCosAngle mistake
+* Minor update for Restock and RestockPlus support
+* Persistent position of Flight Computer window across play sessions
+* Improved PID Controller on torque forces
+* Added support for robotic parts and KSP Custom Axis Groups introduced by Breaking Ground expansion
+* Added limited support for deployable ground parts (Omni 400km range to control station only)
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #792: Request: Save Flight Computer window position across sessions [requested by: Galenmacil]
+* Issue #793: add whitelist for ReStock [requested by: Gordon-Dry]
+* Issue #794: The new KSPAxisGroup controls are not suppported [requested by: ncanceill]
+
+Pull Requests
+-------------
+
+* PR #789: Fix reading values for UpgradeableDish and UpgradeableCosAngle [PR by: ilmat192]
+* PR #790: Apply MissionControlRangeMultiplier to dish mission control antennas [PR by: ilmat192]
 
 ***
 
