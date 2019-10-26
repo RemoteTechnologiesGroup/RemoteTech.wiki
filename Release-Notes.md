@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.3](#version-193)   | 2019-07-21   | 1.7.3       | [1.9.3](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3)            |
+| [1.9.4](#version-194)   | 2019-10-26   | 1.8       | [1.9.4](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.4)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.4](#version-194)   | 2019-10-26   | 1.8       |             |
 | [1.9.3](#version-193)   | 2019-07-21   | 1.7.3       |             |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       |  1.9.3       |
 | [1.9.2](#version-192)   | 2019-04-14   | 1.7       |             |
@@ -73,6 +74,27 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.4
+**Released October 26, 2019**
+
+What's New?
+===========
+
+* Compiled for KSP 1.8
+* Updated ModuleManager to 4.1.0
+* Exposed two recent-introduced APIs, GetMaxRangeDistance and GetRangeDistance, in internal debug window
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
 
 ***
 
