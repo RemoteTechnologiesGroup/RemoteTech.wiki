@@ -66,7 +66,15 @@
 
 * Chains of many links have delay equal to distance/c if signal delay enabled
 
+## Science
+
 * Able to start and complete a transmission of science data (adding to the KSC's science resource)
+
+* Transmit a stored science data from an antenna
+
+* Transmit all science data collected and stored in a science container
+
+* Science packet information displayed on the part action menu of a connected antenna
 
 ## Contracts
 
@@ -113,3 +121,5 @@
 * Launch a probe rocket to an orbit
 
 * Launch a manned rocket to an orbit
+
+* Auto-drive a rover in a low gravity planet at high speed
