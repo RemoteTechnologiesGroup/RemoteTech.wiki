@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.4](#version-194)   | 2019-10-26   | 1.8       | [1.9.4](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.4)            |
+| [1.9.5](#version-195)   | 2019-12-25   | 1.8.1       | [1.9.5](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.5)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.5](#version-195)   | 2019-12-25   | 1.8.1       |             |
 | [1.9.4](#version-194)   | 2019-10-26   | 1.8       |             |
 | [1.9.3](#version-193)   | 2019-07-21   | 1.7.3       |             |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       |  1.9.3       |
@@ -74,6 +75,46 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.5
+**Released December 25, 2019**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.8.1
+* Updated ModuleManager to 4.1.3
+* Fixed issue of wobbling when holding Kill Rotation or Maneuver Node
+* Fixed issue of signal delay and control indicator not hidden in in-flight action group editor
+* Fixed issue of ReStocked-ed antennas auto-deploying in Editor
+* Minor improvements to Rover Computer
+* Introduced new flight computer interface of in-flight PID controller
+* Fixed issue of flight computer commands not saved persistently
+* Fixed issue of part configuration values being duplicated when saving and loading
+* Localized to en-us and zh-cn languages
+* Fixed issue of NullReferenceException when moving deployable science stations between 2 inventories
+* Fixed issue of missing science transmission button and information on antennas
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #797: Missing science transmission options and information on antennae [requested by: mindset-tk]
+* Issue #798: Antennas auto extend and can't retract [requested by: AndresHdzArv]
+* Issue #799: Control indicator obscures in-flight action group editor [requested by: BTAxis]
+* Issue #804: NullReferenceException when carrying deployable probodyne science in EVA [requested by: aidygus]
+* Issue #805: RTUtil.GetBool causes the values and sub-nodes in ProtoPartModuleSnapshot.moduleValues to duplicate [requested by: allista]
+* Issue #806: Flight computer command queue gets wiped unexpectedly [requested by: Ernesto-Alvarez]
+
+Pull Requests
+-------------
+
+* PR #802: Localization [PR by: tinygrox]
+* PR #807: Minor Chinese changes [PR by: tinygrox]
 
 ***
 
