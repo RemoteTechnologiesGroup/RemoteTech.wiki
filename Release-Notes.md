@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.5](#version-195)   | 2019-12-25   | 1.8.1       | [1.9.5](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.5)            |
+| [1.9.6](#version-196)   | 2020-02-15   | 1.9       | [1.9.6](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.6)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.6](#version-196)   | 2020-02-15   | 1.9       |             |
 | [1.9.5](#version-195)   | 2019-12-25   | 1.8.1       |             |
 | [1.9.4](#version-194)   | 2019-10-26   | 1.8       |             |
 | [1.9.3](#version-193)   | 2019-07-21   | 1.7.3       |             |
@@ -75,6 +76,25 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.6
+**Released February 15, 2020**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.9
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
 
 ***
 
