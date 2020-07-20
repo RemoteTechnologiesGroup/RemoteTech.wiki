@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.7](#version-196)   | 2020-07-20   | 1.10       | [1.9.7](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.7)            |
+| [1.9.7](#version-197)   | 2020-07-20   | 1.10       | [1.9.7](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.7)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
