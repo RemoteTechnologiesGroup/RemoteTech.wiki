@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.6](#version-196)   | 2020-02-15   | 1.9       | [1.9.6](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.6)            |
+| [1.9.7](#version-196)   | 2020-07-20   | 1.10       | [1.9.7](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.7)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.7](#version-197)   | 2020-07-20   | 1.10       |             |
 | [1.9.6](#version-196)   | 2020-02-15   | 1.9       |             |
 | [1.9.5](#version-195)   | 2019-12-25   | 1.8.1       |             |
 | [1.9.4](#version-194)   | 2019-10-26   | 1.8       |             |
@@ -76,6 +77,37 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.7
+**Released July 20, 2020**
+
+What's New?
+===========
+
+* Compiled for KSP 1.10
+* Updated ModuleManager to 4.1.4
+* Added support for 2 new probe core parts of KSP 1.10
+* Added support for NearFuture Exploration (minimum 1.0.7)
+* Added support for Universal Storage 2
+* Supported pre-targeting of a dish antenna in VAB and SPH
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #257: Request: pre-target antennae in VAB/SPH [requested by: cerebrate]
+* Issue #725: VAB/SPH dish target allocation (feature request) [requested by: Khormin]
+* Issue #811: Set Antenna Tracking in VAB [requested by: dimitriye98]
+
+Pull Requests
+-------------
+
+* PR #724: VAB and SPH target button [PR by: drunkeNNN]
+* PR #815: Support for Universal Storage 2 [PR by: NullSnapshot]
 
 ***
 
