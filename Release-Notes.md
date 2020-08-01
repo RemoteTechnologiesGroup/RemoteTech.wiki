@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.7](#version-197)   | 2020-07-20   | 1.10       | [1.9.7](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.7)            |
+| [1.9.8](#version-198)   | 2020-08-01   | 1.10.1       | [1.9.8](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.8)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.8](#version-198)   | 2020-08-01   | 1.10.1       |             |
 | [1.9.7](#version-197)   | 2020-07-20   | 1.10       |             |
 | [1.9.6](#version-196)   | 2020-02-15   | 1.9       |             |
 | [1.9.5](#version-195)   | 2019-12-25   | 1.8.1       |             |
@@ -77,6 +78,29 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.8
+**Released August 1, 2020**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.10.1
+* Fixed PID issue of wobbling vessel with very low ratio of torque to mass
+* Added new Flight Computer command to ignore pitch/heading/roll flight controls
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #759: Request: possibility to only set roll / pitch / heading - not all at once [requested by: Gordon-Dry]
+
+Pull Requests
+-------------
 
 ***
 
