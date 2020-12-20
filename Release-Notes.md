@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.8](#version-198)   | 2020-08-01   | 1.10.1       | [1.9.8](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.8)            |
+| [1.9.9](#version-199)   | 2020-12-19   | 1.11       | [1.9.9](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.9)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.9](#version-199)   | 2020-12-19   | 1.11       |             |
 | [1.9.8](#version-198)   | 2020-08-01   | 1.10.1       |             |
 | [1.9.7](#version-197)   | 2020-07-20   | 1.10       |             |
 | [1.9.6](#version-196)   | 2020-02-15   | 1.9       |             |
@@ -78,6 +79,32 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.9
+**Released December 19, 2020**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.11
+* Fixed UI issue of missing signal delay and flight computer button
+* Added preventative measure for scenario of a vessel/part exiting simulation range
+* Readded data protection for saved flight computer commands during loading
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #821: Flight UI not visible in KSP 1.11 [requested by: gjulianm]
+* Issue #820: Order's queue lost when switching vessels (or going SC) [requested by: Jacchus]
+* Issue #817: Severe disruption in simulation when parts disappear because they go out of simulation range [requested by: Ernesto-Alvarez]
+
+Pull Requests
+-------------
 
 ***
 
