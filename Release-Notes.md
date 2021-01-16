@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.9](#version-199)   | 2020-12-19   | 1.11       | [1.9.9](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.9)            |
+| [1.9.10](#version-1910)   | 2021-01-16   | 1.11       | [1.9.10](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.10)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.10](#version-1910)   | 2021-01-16   | 1.11       |             |
 | [1.9.9](#version-199)   | 2020-12-19   | 1.11       |             |
 | [1.9.8](#version-198)   | 2020-08-01   | 1.10.1       |             |
 | [1.9.7](#version-197)   | 2020-07-20   | 1.10       |             |
@@ -79,6 +80,33 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.10
+**Released January 16, 2021**
+
+What's New?
+===========
+
+* Add support for a renamed part of HG-5 High Gain Antenna
+* Add support for cargo storage of small RemoteTech antennas
+* Add new Flight Computer error message on no maneuver node to execute
+* Add multiple protections against the construction functionality introduced by KSP 1.11
+* Add preventative check of the filter UI against non-existent KSP interface components during loading
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #822: stock HG-5 High Gain Antenna renamed [requested by: mcortez]
+
+Pull Requests
+-------------
+
+* PR #824: Duplicate config for HighGainAntenna5 for 1.11 [PR by: doubleplush]
 
 ***
 
