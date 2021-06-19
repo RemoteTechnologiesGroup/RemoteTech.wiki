@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.10](#version-1910)   | 2021-01-16   | 1.11       | [1.9.10](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.10)            |
+| [1.9.11](#version-1911)   | 2021-06-19   | 1.11.2       | [1.9.11](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.11)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.11](#version-1911)   | 2021-06-19   | 1.11.2       |             |
 | [1.9.10](#version-1910)   | 2021-01-16   | 1.11       |             |
 | [1.9.9](#version-199)   | 2020-12-19   | 1.11       |             |
 | [1.9.8](#version-198)   | 2020-08-01   | 1.10.1       |             |
@@ -80,6 +81,32 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.11
+**Released June 19, 2021**
+
+What's New?
+===========
+
+* Increase the range of RA-15 antenna from 10 Gm to 20 Gm and decrease the power drain rate from 1.10 to 0.95 to be more comparable with Communotron HG-55
+* Increase the range of RA-100 antenna from 100 Gm to 250 Gm to be more comparable with CommTech-1
+* Add a new misc option of stopping time wrap upon reconnection 
+* Add support for a new restock-relay-radial-2_v2 antenna (4 HighGain5 antennae stuck together) for RestockPlus KSP 1.11 update
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+* Issue #827: Balance: Deployable/Relay Antennas [requested by: dbackstr]
+
+Pull Requests
+-------------
+
+* PR #825: RestockPlus antenna name fix KSP 1.11 update [PR by: Wombatlord]
 
 ***
 
