@@ -2,7 +2,7 @@
 
 |      Release Notes      | Release Date | KSP Version | Downloads   |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
-| [1.9.11](#version-1911)   | 2021-06-19   | 1.11.2       | [1.9.11](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.11)            |
+| [1.9.12](#version-1912)   | 2021-07-10   | 1.12.1       | [1.9.12](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.12)            |
 | [1.9.3.131](#version-193131)   | 2019-07-21   | 1.3.1       | [1.9.3.131](https://github.com/RemoteTechnologiesGroup/RemoteTech/releases/tag/1.9.3.131)            |
 
 ***
@@ -16,6 +16,7 @@
 
 |         Version         | Release Date | KSP Version |  Back-port  |
 |:-----------------------:|:------------:|:-----------:|:-----------:|
+| [1.9.12](#version-1912)   | 2021-07-10   | 1.12.1       |             |
 | [1.9.11](#version-1911)   | 2021-06-19   | 1.11.2       |             |
 | [1.9.10](#version-1910)   | 2021-01-16   | 1.11       |             |
 | [1.9.9](#version-199)   | 2020-12-19   | 1.11       |             |
@@ -81,6 +82,26 @@
 | [1.0.6](#version-106)   | ?            | ?           |             |
 | [1.0.5](#version-105)   | ?            | ?           |             |
 | [1.0.0](#version-10)    | ?            | ?           |             |
+
+***
+
+# Version 1.9.12
+**Released July 10, 2021**
+
+What's New?
+===========
+
+* Recompiled for KSP 1.12.1
+* Fixed the mispositon of the signal delay interface
+
+Detailed Changelog
+==================
+
+Fixed Issues
+------------
+
+Pull Requests
+-------------
 
 ***
 
